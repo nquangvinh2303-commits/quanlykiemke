@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/ivImage"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="centerCrop"
+            android:background="@color/background"
+            android:contentDescription="Chạm để chọn ảnh"/>
+
+        <TextView
+            android:id="@+id/tvPickImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:padding="6dp"
+            android:text="Chọn ảnh sản phẩm"
+            android:textColor="@color/primary"
+            android:textSize="13sp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <EditText
+                android:id="@+id/edtCode"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Mã hàng / mã vạch"
+                android:singleLine="true"
+                android:padding="10dp"
+                android:background="@drawable/bg_card"
+                android:textColor="@color/text_primary"/>
+
+            <Button
+                android:id="@+id/btnScanCode"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:text="Quét"
+                android:textColor="@android:color/white"
+                android:backgroundTint="@color/primary"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edtName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:hint="Tên hàng hóa"
+            android:singleLine="true"
+            android:padding="10dp"
+            android:background="@drawable/bg_card"
+            android:textColor="@color/text_primary"/>
+
+        <Spinner
+            android:id="@+id/spnCategory"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_card"/>
+
+        <Spinner
+            android:id="@+id/spnWarehouse"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_card"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <EditText
+                android:id="@+id/edtQuantity"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Số lượng"
+                android:inputType="number"
+                android:singleLine="true"
+                android:padding="10dp"
+                android:background="@drawable/bg_card"
+                android:textColor="@color/text_primary"/>
+
+            <EditText
+                android:id="@+id/edtUnit"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:hint="Đơn vị (cái, hộp...)"
+                android:singleLine="true"
+                android:padding="10dp"
+                android:background="@drawable/bg_card"
+                android:textColor="@color/text_primary"/>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edtPrice"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="6dp"
+            android:hint="Đơn giá"
+            android:inputType="numberDecimal"
+            android:singleLine="true"
+            android:padding="10dp"
+            android:background="@drawable/bg_card"
+            android:textColor="@color/text_primary"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <EditText
+                android:id="@+id/edtMinStock"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Tồn tối thiểu"
+                android:inputType="number"
+                android:singleLine="true"
+                android:padding="10dp"
+                android:background="@drawable/bg_card"
+                android:textColor="@color/text_primary"/>
+
+            <EditText
+                android:id="@+id/edtMaxStock"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:hint="Tồn tối đa (0 = không giới hạn)"
+                android:inputType="number"
+                android:singleLine="true"
+                android:padding="10dp"
+                android:textSize="13sp"
+                android:background="@drawable/bg_card"
+                android:textColor="@color/text_primary"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvQtyNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Số lượng tồn chỉ thay đổi qua Nhập kho, Xuất kho hoặc Kiểm kê."
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:visibility="gone"/>
+    </LinearLayout>
+</ScrollView>

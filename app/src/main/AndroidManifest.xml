@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Quản Lý Kiểm Kê"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QuanLyKiemKe">
+
+        <!-- ĐĂNG NHẬP (màn hình khởi động) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- MÀN HÌNH CHÍNH / TỔNG QUAN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- QUẢN LÝ HÀNG HÓA -->
+        <activity
+            android:name=".ProductActivity"
+            android:exported="false" />
+
+        <!-- KIỂM KÊ -->
+        <activity
+            android:name=".InventoryActivity"
+            android:exported="false" />
+
+        <!-- CHI TIẾT PHIẾU KIỂM KÊ -->
+        <activity
+            android:name=".CheckDetailActivity"
+            android:exported="false" />
+
+        <!-- NHẬP / XUẤT KHO -->
+        <activity
+            android:name=".StockActivity"
+            android:exported="false" />
+
+        <!-- DANH MỤC / KHO -->
+        <activity
+            android:name=".CatalogActivity"
+            android:exported="false" />
+
+        <!-- BÁO CÁO -->
+        <activity
+            android:name=".ReportActivity"
+            android:exported="false" />
+
+        <!-- TIỆN ÍCH: sao lưu, tài khoản... -->
+        <activity
+            android:name=".MoreActivity"
+            android:exported="false" />
+
+        <!-- Chia sẻ file CSV xuất ra -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>
